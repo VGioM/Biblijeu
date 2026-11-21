@@ -34,12 +34,9 @@ commande), pour Swift Testing.
 
 ---
 
-## Windows et Linux
+## Sur Linux
 
-Biblijeu existe aussi pour Windows et pour Linux : des applications natives en Rust ([egui](https://github.com/emilk/egui)), avec la même bibliothèque, les mêmes réglages et la même mise à jour intégrée. Les fichiers sont dans les mêmes [releases](https://github.com/VGioM/Biblijeu/releases) que la version Mac, un par plateforme.
-
-- **Windows 10 ou 11 (64 bits)** : téléchargez `Biblijeu-<version>-windows-x64.zip`, décompressez-le où vous voulez et lancez `Biblijeu.exe`. Rien à installer. Au premier lancement, SmartScreen peut bloquer l'app (elle n'est pas signée) : **Informations complémentaires** → **Exécuter quand même**. Les jeux Windows se lancent directement, les jeux Steam par Steam ; les émulateurs (`.exe` installés ou portables) sont trouvés dans Program Files, AppData, Scoop, le PATH et vos dossiers d'émulateurs, et les lanceurs (Epic, GOG, EA, Battle.net…) dans le menu Démarrer. Le code est sur la branche [`windows`](https://github.com/VGioM/Biblijeu/tree/windows/windows).
-- **Linux x86_64** : téléchargez `Biblijeu-<version>-linux-x86_64.AppImage`, rendez-le exécutable (`chmod +x`) et lancez-le. Émulateurs en Flatpak, en paquet ou en AppImage ; les jeux Windows passent par Proton (celui que Steam a installé). Le code est sur la branche [`linux`](https://github.com/VGioM/Biblijeu/tree/linux/linux).
+Biblijeu est une application macOS. Sur Linux, son remplaçant est [MinimalSteam](https://github.com/VGioM/MinimalSteam), un lanceur léger pour les jeux Steam et non-Steam.
 
 ## Ce qu'elle fait
 
